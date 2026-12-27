@@ -1,12 +1,13 @@
 # HowSteep
 
 **[howsteep.org](https://howsteep.org)** — reproducible LiDAR gradient
-ladders for road climbs, so far in the UK, the north-eastern United States,
-Hawaii, Switzerland and Austria: wherever open 1 m (or finer) LiDAR and an
-open road inventory exist, the survey can go. Austria is measured without
-downloading a terrain model at all: the federal 1 m grid is read block by
-block from its server, one kilometre at a time. Every maximum states its measurement distance, because a hill
-can honestly be 32% over 2 m and 25% over 100 m at once.
+ladders for more than 34,000 road climbs in seven countries: the UK, the
+United States, France, Switzerland, Austria, Norway and New Zealand.
+Wherever open 1 m (or finer) LiDAR and an open road inventory exist, the
+survey can go; the elevation data behind each country, and its known
+problems, are listed on the [sources page](https://howsteep.org/sources).
+Every maximum states its measurement distance, because a hill can honestly
+be 32% over 2 m and 25% over 100 m at once.
 
 This repository is the public face of the project: **corrections,
 local knowledge and photo reports** are collected here as issues.
