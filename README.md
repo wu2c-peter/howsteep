@@ -74,8 +74,7 @@ you may reuse — the terms are settled:
   (attribution + share-alike, as inherited from OpenStreetMap);
 - **the decisions dataset** (every route ever considered, with its reason
   code; tables and per-state geometry at
-  [howsteep.org/data/decisions](https://howsteep.org/data/decisions/), the
-  full GeoPackage on this repository's [Releases](../../releases) page) —
+  [howsteep.org/data/decisions](https://howsteep.org/data/decisions/)) —
   ODbL 1.0; see [DECISIONS.md](DECISIONS.md);
 - **the OCL spec** — CC BY 4.0; **the JSON Schema** — MIT;
 - **the site as a whole** (its selection, arrangement and complete

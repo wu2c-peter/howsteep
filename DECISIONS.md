@@ -5,9 +5,9 @@ and why each one stands where it does. A climb missing from the rankings is a
 decision, not an oversight, and this dataset lets anyone check the decision.
 
 Current release: **[howsteep.org/data/decisions/](https://howsteep.org/data/decisions/)**
-(tables, per-state geometry, this registry). The complete GeoPackage of every
-line is on the [Releases](../../releases) page. Licence: ODbL 1.0, like the rest
-of the survey's data.
+(tables, per-state geometry, this registry). The complete GeoPackage is not
+offered for download at present. Licence: ODbL 1.0, like the rest of the
+survey's data.
 
 ## How a road becomes a climb page
 
@@ -48,7 +48,7 @@ of the survey's data.
 | `never-paged.csv` | 139,524 | routes measured in a survey run that never became a page, one row per run |
 | `never-measured.csv` | 16,633 | routes proposed by discovery that no batch measured |
 | `codes.csv` | | the reason-code registry below |
-| `decisions.gpkg` | | the line of every row that has one, WGS 84, one layer per stage (Releases page) |
+| `decisions.gpkg` | | the line of every row that has one, WGS 84, one layer per stage (not offered for download at present) |
 | `geojson/` | | the same lines as gzipped GeoJSON, split by layer, section and state |
 | `manifest.json` | | counts by stage and code, SHA-256 per file, what could not be located |
 
