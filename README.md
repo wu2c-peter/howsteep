@@ -18,11 +18,11 @@ The measurement pipeline lives in a private repository.
 Use the [climb report form](../../issues/new/choose). The most valuable
 reports are the ones only a person on the ground can make:
 
-- a gradient **sign** we don't show, or one that has been repainted
-  (signs change — we date every observation);
-- a road that is **gated, private or unsurfaced** despite our checks;
-- a **name** locals actually use for a climb we auto-named;
-- a **climb we're missing** entirely;
+- a gradient **sign** the site doesn't show, or one that has been repainted
+  (signs change — every observation is dated);
+- a road that is **gated, private or unsurfaced** despite the checks;
+- a **name** locals actually use for a climb that was named automatically;
+- a **climb that is missing** entirely;
 - **photos** of any of the above — drag them straight into the form.
 
 Discovered climbs on the site are hypotheses derived from LiDAR terrain

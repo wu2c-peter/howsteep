@@ -7,7 +7,7 @@ body:
     id: climb-url
     attributes:
       label: Climb page
-      description: Paste the howsteep.org link (or say "missing climb" and tell us where).
+      description: Paste the howsteep.org link (or say "missing climb" and where it is).
       placeholder: https://howsteep.org/climb/…
     validations:
       required: true
@@ -47,7 +47,7 @@ body:
     id: credit
     attributes:
       label: Credit (optional)
-      description: Name/handle to credit if we use your report. Leave blank to stay anonymous.
+      description: Name/handle to credit if your report is used. Leave blank to stay anonymous.
   - type: checkboxes
     id: permission
     attributes:
